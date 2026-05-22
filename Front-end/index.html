@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexShine - Car Booking System</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo"><i class="fa-solid fa-car-side"></i> NexShine</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#booking-section">Book Now</a></li>
+            <li><a href="#bookings-section">My Bookings</a></li>
+            <li><a href="#shops-section">Shops</a></li>
+        </ul>
+        <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Premium Car Care at Your Doorstep</h1>
+            <p>Book a professional wash in seconds. We come to you.</p>
+            <a href="#booking-section" class="cta-button">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Booking Form Section -->
+    <section id="booking-section" class="container">
+        <div class="form-wrapper">
+            <h2>New Booking</h2>
+            <form id="bookingForm">
+                <div class="input-group">
+                    <label>Customer Name</label>
+                    <input type="text" id="cName" placeholder="e.g. Samarth" required>
+                </div>
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="cPhone" placeholder="e.g. 9876543210" required>
+                </div>
+                <div class="input-group">
+                    <label>Car Model</label>
+                    <input type="text" id="cModel" placeholder="e.g. BMW X5" required>
+                </div>
+                <div class="input-group">
+                    <label>Wash Type</label>
+                    <select id="cWashType">
+                        <option value="Normal Wash">Normal Wash (₹300)</option>
+                        <option value="Foam Wash">Foam Wash (₹500)</option>
+                        <option value="Premium Detailing">Premium Detailing (₹1200)</option>
+                        <option value="Interior Cleaning">Interior Cleaning (₹800)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">Submit Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Bookings List Section -->
+    <section id="bookings-section" class="container">
+        <div class="section-header">
+            <h2>Recent Bookings</h2>
+            
+            <!-- Search and Filter -->
+            <div class="controls">
+                <input type="text" id="searchInput" placeholder="Search by Name or Phone...">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-status="all">All</button>
+                    <button class="filter-btn" data-status="PENDING">Pending</button>
+                    <button class="filter-btn" data-status="COMPLETED">Completed</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loader" class="loader hidden"></div>
+
+        <!-- Bookings Grid -->
+        <div id="bookingGrid" class="booking-grid">
+            <!-- Booking cards will be injected here by JS -->
+        </div>
+    </section>
+
+    <!-- Nearby Shops Section -->
+    <section id="shops-section" class="container">
+        <h2>Nearby Wash Shops</h2>
+        <div id="shopsGrid" class="shops-grid">
+            <!-- Shop cards will be injected here by JS -->
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 NexShine. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
